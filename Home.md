@@ -8,7 +8,12 @@ The Tech-Docu Generator creates a complete system documentation for your salesfo
 Need an easy to analyze and complete backup of you salesforce-Org? Why not create a database-snapshot into a local database? The Database-Backup generates a complete copy of your Org into Sqlite. Therefore you can review the entire data, analysze it using SQL, etc.
 ### salesforce.com Metadata-Downloader
 The Metadata-Downloader does a complete download of your Org-Metadata to your local hard-drive.
-
+## Drafted Features
+When I started implementing sfdcCommander I had a lot of different ideas in mind how to ease the day of a salesforce-administrator. The following features were only started but not completed. Interested Java-developers might use the inspiration to complete the following features.
+### Metadata-Comparison
+Idea: Ensure an identical Org-Setup after a deployment from one salesforce-Org to another or just for two different salesforce-Orgs. I started the implementation of a metadata-comparison to find out, which things are differently setup in different salesforce-Orgs by downloading the metadata of both orgs and comparing the XML automatically.
+### Version Control for salesforce.com
+Idea: Download the metadata of a salesforce-Org and put it under version-control in Subversion. This gives you the possibility to review changes made since the last commit to a subversion repository (e.g. since the last release, month or day)
 ## Good to know
 This tool has been developed by my to avoid writing technical documentations and to be able to analyze salesforce.com data using SQL. As it was just a fun-project in my free time, I did not optimize it like I would do when implementing a business-application at work. Furthermore I developed an online-service which follows a more-generic approach of salesforce.com metadata-analysis (e.g. instead of XSLT for the documentation). I think the tool itself can be helpful and if you are a Java-Developer working with salesforce.com it is a very good starting point for the implementation of further ideas.
 ### Development Environment
