@@ -2,7 +2,7 @@
 Once configured sfdcCommander offers you helpful features to save a lot of time in the administration of your salesforce.com Organizations
 
 ## Features
-### salesforce.com Tech-Docu Generator
+### [salesforce.com Tech-Docu Generator](salesforce.com-tech-docu-generator)
 The Tech-Docu Generator creates a complete system documentation for your salesforce-Orgs with only one click! This is especially helpful, if you need an easy to access and always up-to-date documentation for your salesforce-Orgs. The documentation contains most of the salesforce entities like Objects, Page-Layouts, Profiles, Permission-Sets, etc. Furthermore the documentation is very user-friendly. Page-Layouts are displayed in the documentation like they are shown in salesforce.com when you view them.
 ### salesforce.com Database-Backup
 Need an easy to analyze and complete backup of you salesforce-Org? Why not create a database-snapshot into a local database? The Database-Backup generates a complete copy of your Org into Sqlite. Therefore you can review the entire data, analysze it using SQL, etc.
