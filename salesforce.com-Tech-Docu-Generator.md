@@ -6,6 +6,7 @@ The great thing about the sfdcCommander Tech-Docu Generator is the combination o
 ## Screenshots
 ### Object-Fields
 View lots of entity attributes like fields of salesforce-Objects incl. their specifics like picklist-values.
+![sfdcCommander TechDocu: Object-Fields](//static.force-box.com/img/Object-Fields.png)
 ### Page-Layouts
 View page-layouts like they appear in salesforce.com itself without any minute of work to visualize them.
 ### Code-Highlighting
