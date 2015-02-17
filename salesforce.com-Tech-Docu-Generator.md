@@ -4,4 +4,13 @@ The salesforce.com Tech-Docu Generator offers you a complete system-documentatio
 ## Benefits
 The great thing about the sfdcCommander Tech-Docu Generator is the combination of standard-fields and custom fields. If you download the salesforce.com Metadata, you normally only get custom fields. Especially in objects like "Account" a lot of fields would be missing in a technical documentation generated via the Metadata-API. On the other hand, the Partner-API does not provide the actual "Description" fields in every entity, which serve a good documentation. This tool combines both APIs to generate a complete documentation including standard-fields, custom-fields and the description of every system configuration.
 ## Screenshots
-Coming soon!
+### Object-Fields
+View lots of entity attributes like fields of salesforce-Objects incl. their specifics like picklist-values.
+### Page-Layouts
+View page-layouts like they appear in salesforce.com itself without any minute of work to visualize them.
+### Code-Highlighting
+Interested in having your source-code integrated into the system documentation? Here you even get the syntax highlighted!
+### Quick-Navigation
+To avoid unnecessary scrolling, just click where you want to go.
+### Responsive Design
+Thanks to jQuery and Bootstrap, the documentation is compatible with a lot of different browsers and mobile devices!
