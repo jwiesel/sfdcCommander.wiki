@@ -9,9 +9,13 @@ View lots of entity attributes like fields of salesforce-Objects incl. their spe
 ![sfdcCommander TechDocu: Object-Fields](http://static.force-box.com/img/Object-Fields.png)
 ### Page-Layouts
 View page-layouts like they appear in salesforce.com itself without any minute of work to visualize them.
+![sfdcCommander TechDocu: Page-Layouts](http://static.force-box.com/img/Layout.png)
 ### Code-Highlighting
 Interested in having your source-code integrated into the system documentation? Here you even get the syntax highlighted!
+![sfdcCommander TechDocu: Code-Highlighting](http://static.force-box.com/img/Code-Highlighting.png)
 ### Quick-Navigation
 To avoid unnecessary scrolling, just click where you want to go.
+![sfdcCommander TechDocu: Quick-Navigation](http://static.force-box.com/img/Quick-Nav.png)
 ### Responsive Design
 Thanks to jQuery and Bootstrap, the documentation is compatible with a lot of different browsers and mobile devices!
+![sfdcCommander TechDocu: Responsive Design](http://static.force-box.com/img/Responsive-Design.png)
