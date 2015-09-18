@@ -31,10 +31,10 @@ This tool has been developed by my to avoid writing technical documentations and
 * Simply enter your data (Org-Name, credentials, output-folders) like shown in "config/sampleOrg.properties"
 * You can afterwards start any command by typing in the following
 
-`java -jar sfdcCommander.jar -<command> config/SampleOrg.properties`
+`java -jar sfdcCommander.jar --<command> -c config/SampleOrg.properties`
 * Example for Tech-Docu generation
 
-`java -jar sfdcCommander.jar -render config/SampleOrg.properties`
+`java -jar sfdcCommander.jar --render -c config/SampleOrg.properties`
 
 ## What else?
 I am very curious for any kind of feedback! Again: I only developed the tool in my free-time, but I hope this tool helps!
