@@ -26,6 +26,10 @@ This tool has been developed by my to avoid writing technical documentations and
 * Windows Installer Xml Compiler (if you want to generate a Windows-installer)
 * Various open-source libraries managed by Maven
 
+### Build Process
+This project uses Travis-CI for it's builds.
+Current build status: [![Build Status](https://travis-ci.org/jwiesel/sfdcCommander.svg?branch=master)](https://travis-ci.org/jwiesel/sfdcCommander)
+
 ### How to configure & start sfdcCommander?
 * The configuration contains one property-file per salesforce-Org.
 * Simply enter your data (Org-Name, credentials, output-folders) like shown in "config/sampleOrg.properties"
