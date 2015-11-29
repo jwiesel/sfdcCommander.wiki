@@ -3,13 +3,13 @@ Once configured sfdcCommander offers you helpful features to save a lot of time 
 
 ## Features
 ### [salesforce.com Tech-Docu Generator](salesforce.com-tech-docu-generator)
-The Tech-Docu Generator creates a complete system documentation for your salesforce-Orgs with only one click! This is especially helpful, if you need an easy to access and always up-to-date documentation for your salesforce-Orgs. The documentation contains most of the salesforce entities like Objects, Page-Layouts, Profiles, Permission-Sets, etc. Furthermore the documentation is very user-friendly. Page-Layouts are displayed in the documentation like they are shown in salesforce.com when you view them.
+The Tech-Docu Generator creates a complete system documentation for your salesforce-Orgs with only one click! This is especially helpful, if you need an easy to access and always up-to-date documentation for your salesforce-Orgs. The documentation contains most of the salesforce entities like Objects, Page-Layouts, Profiles, Permission-Sets, etc. Furthermore the documentation is very user-friendly and responsive. You can view it on tablets and smartphones, if you like. Page-Layouts are displayed in the documentation like they are shown in salesforce.com when you view them.
 ### salesforce.com Database-Backup
 Need an easy to analyze and complete backup of you salesforce-Org? Why not create a database-snapshot into a local database? The Database-Backup generates a complete copy of your Org into Sqlite. Therefore you can review the entire data, analyze it using SQL, etc.
 ### salesforce.com Schema-Export
-The Schema-Export offers you the ability to generate a complete Object-Schema into a Microsoft Excel-Sheet for every object at the same time. You can easily store the complete structure of your data model with only one click. This is especially helpful if separate files are needed in your documentation, if you want to share the schema of only one special object or if you want to process the data model in a certain way. 
+The Schema-Export offers you the ability to generate a complete Object-Schema into a Microsoft Excel-Sheet for every object at the same time. You can easily store the complete structure of your data model with only one click. This is especially helpful if separate files are needed in your documentation. E.g. if you want to share the schema of only one special object or if you want to process the data model in a certain way. 
 ### salesforce.com Metadata-Downloader
-The Metadata-Downloader does a complete download of your Org-Metadata to your local hard-drive.
+The Metadata-Downloader does a complete download of your Org-Metadata to your local hard-drive. The nice thing about this functionality in sfdcCommander is: You neither need a build.xml nor a package.xml. sfdcCommander automatically downloads all members of all entities in your org. --> complete metadata.
 ## Drafted Features
 When I started implementing sfdcCommander I had a lot of different ideas in mind how to ease the day of a salesforce-administrator. The following features were only started but not completed. Interested Java-developers might use the inspiration to complete the following features.
 ### Metadata-Comparison
@@ -17,28 +17,34 @@ Idea: Ensure an identical Org-Setup after a deployment from one salesforce-Org t
 ### Version Control for salesforce.com
 Idea: Download the metadata of a salesforce-Org and put it under version-control in Subversion. This gives you the possibility to review changes made since the last commit to a subversion repository (e.g. since the last release, month or day)
 ## Good to know
-This tool has been developed by my to avoid writing technical documentations and to be able to analyze salesforce.com data using SQL. As it was just a fun-project in my free time, I did not optimize it like I would do when implementing a business-application at work. Furthermore I developed an online-service which follows a more-generic approach of salesforce.com metadata-analysis (e.g. instead of XSLT for the documentation). I think the tool itself can be helpful and if you are a Java-Developer working with salesforce.com it is a very good starting point for the implementation of further ideas.
+In the first instance this tool has been developed to avoid writing technical documentations and to be able to analyze salesforce.com data using SQL. Since then it evolved to a stable application helping you save time with things which can normally steal a lot of time (e.g. finding all implicit members in a package.xml). sfdcCommander is a client application which can be used manually or via scheduled jobs. If you are looking for an online-service which does this job for you, let me know. I developed a SaaS platform to manage metadata and salesforce releases. The online service follows a more-generic approach of salesforce.com metadata-analysis (e.g. instead of XSLT for the documentation). I think sfdcCommander itself can be helpful and if you are a technical person working with salesforce.com. Furthermore it is a very good starting point for the implementation of further ideas to master your metadata.
 ### Development Environment
-* Windows 7 64bit
+* Windows 7 64bit / Ubuntu 15.10 64bit
+* JDK 7 & JDK 8
 * Eclipse-IDE
 * Maven Dependency Management
-* Git (of course :-) )
-* Windows Installer Xml Compiler (if you want to generate a Windows-installer)
+* Git & Github (of course :-) )
+* Windows Installer Xml Compiler (if you want to generate a Windows-installer next to the portable version)
 * Various open-source libraries managed by Maven
+* Travis-CI for automated builds
 
 ### Build Process
 This project uses Travis-CI for it's builds.
 Current build status: [![Build Status](https://travis-ci.org/jwiesel/sfdcCommander.svg?branch=master)](https://travis-ci.org/jwiesel/sfdcCommander)
 
 ### How to configure & start sfdcCommander?
-* The configuration contains one property-file per salesforce-Org.
-* Simply enter your data (Org-Name, credentials, output-folders) like shown in "config/sampleOrg.properties"
+* The configuration consists of one property-file per salesforce-Org.
+* Simply enter your data (Org-Name, credentials, output-folders) like shown in [config/SampleOrg.properties](https://github.com/jwiesel/sfdcCommander/blob/master/sfdcCommander/config/SampleOrg.properties)
 * You can afterwards start any command by typing in the following
 
-`java -jar sfdcCommander.jar --<command> -c config/SampleOrg.properties`
+```Batchfile
+java -jar sfdcCommander.jar --<command> -c config/SampleOrg.properties
+```
 * Example for Tech-Docu generation
 
-`java -jar sfdcCommander.jar --render -c config/SampleOrg.properties`
+```Batchfile
+java -jar sfdcCommander.jar --render -c config/SampleOrg.properties
+```
 
 ## What else?
-I am very curious for any kind of feedback! Again: I only developed the tool in my free-time, but I hope this tool helps!
+I am very curious for any kind of feedback! Write me your ideas or just create new issues here in Github. I will be happy to have a look and to implement them, if possible. :-) I hope this tool helps!
