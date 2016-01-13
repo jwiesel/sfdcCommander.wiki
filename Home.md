@@ -45,7 +45,8 @@ This project uses Travis-CI for it's builds.
 Current build status: [![Build Status](https://travis-ci.org/jwiesel/sfdcCommander.svg?branch=master)](https://travis-ci.org/jwiesel/sfdcCommander)
 
 ### How to configure & start sfdcCommander?
-* The configuration consists of one property-file per salesforce-Org.
+sfdcCommander offers two different user interfaces. A graphical user interface (GUI) and a command line interface (CLI). The GUI is optimized to work on Windows and Linux based operating systems.
+* sfdcCommander uses one configuration file per salesforce.com-Org.
 * Simply enter your data (Org-Name, credentials, output-folders) like shown in [config/SampleOrg.properties](https://github.com/jwiesel/sfdcCommander/blob/master/sfdcCommander/config/SampleOrg.properties)
 * You can afterwards start any command by typing in the following
 
@@ -57,6 +58,8 @@ java -jar sfdcCommander.jar --<command> -c config/SampleOrg.properties
 ```Batchfile
 java -jar sfdcCommander.jar --render -c config/SampleOrg.properties
 ```
+* Or you can easily select the required action in the GUI.
+![sfdcCommander Graphical User Interface](http://static.force-box.com/img/sfdcCommander-userinterface.png)
 
 ## What else?
 I am very curious for any kind of feedback! Write me your ideas or just create new issues here in Github. I will be happy to have a look and to implement them, if possible. :-) I hope this tool helps!
