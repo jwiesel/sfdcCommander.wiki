@@ -3,18 +3,30 @@ Once configured sfdcCommander offers you helpful features to save a lot of time 
 
 ## Features
 ### [salesforce.com Tech-Docu Generator](salesforce.com-tech-docu-generator)
+![salesforce.com Documentation Generator](http://static.force-box.com/img/documentation-generator.png)
+
 The Tech-Docu Generator creates a complete system documentation for your salesforce-Orgs with only one click! This is especially helpful, if you need an easy to access and always up-to-date documentation for your salesforce-Orgs. The documentation contains most of the salesforce entities like Objects, Page-Layouts, Profiles, Permission-Sets, etc. Furthermore the documentation is very user-friendly and responsive. You can view it on tablets and smartphones, if you like. Page-Layouts are displayed in the documentation like they are shown in salesforce.com when you view them.
 ### [salesforce.com Database-Backup](salesforce.com database backup)
+![salesforce.com Database Backup](http://static.force-box.com/img/database-backup.png)
+
 Need an easy to analyze and complete backup of you salesforce-Org? Why not create a database-snapshot into a local database? The Database-Backup generates a complete copy of your Org into Sqlite. Therefore you can review the entire data, analyze it using SQL, etc.
 ### salesforce.com Schema-Export
+![salesforce.com Schema-Export](http://static.force-box.com/img/schema-export.png)
+
 The Schema-Export offers you the ability to generate a complete Object-Schema into a Microsoft Excel-Sheet for every object at the same time. You can easily store the complete structure of your data model with only one click. This is especially helpful if separate files are needed in your documentation. E.g. if you want to share the schema of only one special object or if you want to process the data model in a certain way. 
 ### salesforce.com Metadata-Downloader
+![Automatic salesforce.com Metadata Download](http://static.force-box.com/img/metadata-download.png)
+
 The Metadata-Downloader does a complete download of your Org-Metadata to your local hard-drive. The nice thing about this functionality in sfdcCommander is: You neither need a build.xml nor a package.xml. sfdcCommander automatically downloads all members of all entities in your org. --> complete metadata.
 ## Drafted Features
 When I started implementing sfdcCommander I had a lot of different ideas in mind how to ease the day of a salesforce-administrator. The following features were only started but not completed. Interested Java-developers might use the inspiration to complete the following features.
 ### Metadata-Comparison
+![salesforce.com Org-Compare](http://static.force-box.com/img/compare-orgs.png)
+
 Idea: Ensure an identical Org-Setup after a deployment from one salesforce-Org to another or just for two different salesforce-Orgs. I started the implementation of a metadata-comparison to find out, which things are differently setup in different salesforce-Orgs by downloading the metadata of both orgs and comparing the XML automatically.
 ### Version Control for salesforce.com
+![salesforce.com Version Control](http://static.force-box.com/img/version-control.png)
+
 Idea: Download the metadata of a salesforce-Org and put it under version-control in Subversion. This gives you the possibility to review changes made since the last commit to a subversion repository (e.g. since the last release, month or day)
 ## Good to know
 In the first instance this tool has been developed to avoid writing technical documentations and to be able to analyze salesforce.com data using SQL. Since then it evolved to a stable application helping you save time with things which can normally steal a lot of time (e.g. finding all implicit members in a package.xml). sfdcCommander is a client application which can be used manually or via scheduled jobs. If you are looking for an online-service which does this job for you, let me know. I developed a SaaS platform to manage metadata and salesforce releases. The online service follows a more-generic approach of salesforce.com metadata-analysis (e.g. instead of XSLT for the documentation). I think sfdcCommander itself can be helpful and if you are a technical person working with salesforce.com. Furthermore it is a very good starting point for the implementation of further ideas to master your metadata.
