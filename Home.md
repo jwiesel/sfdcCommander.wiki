@@ -1,5 +1,4 @@
-# Welcome to the sfdcCommander wiki!
-Once configured sfdcCommander offers you helpful features to save a lot of time in the administration of your salesforce.com Organizations
+sfdcCommander is a metadata management tool for salesforce.com. It offers you helpful features to understand and improve your metadata configuration. Furthermore you can save a lot of time in the administration of your salesforce.com Organizations
 
 ## Features
 ### [salesforce.com Tech-Docu Generator](salesforce.com-tech-docu-generator)
@@ -29,20 +28,15 @@ Idea: Ensure an identical Org-Setup after a deployment from one salesforce-Org t
 
 Idea: Download the metadata of a salesforce-Org and put it under version-control in Subversion. This gives you the possibility to review changes made since the last commit to a subversion repository (e.g. since the last release, month or day)
 ## Good to know
-In the first instance this tool has been developed to avoid writing technical documentations and to be able to analyze salesforce.com data using SQL. Since then it evolved to a stable application helping you save time with things which can normally steal a lot of time (e.g. finding all implicit members in a package.xml). sfdcCommander is a client application which can be used manually or via scheduled jobs. If you are looking for an online-service which does this job for you, let me know. I developed a SaaS platform to manage metadata and salesforce releases. The online service follows a more-generic approach of salesforce.com metadata-analysis (e.g. instead of XSLT for the documentation). I think sfdcCommander itself can be helpful and if you are a technical person working with salesforce.com. Furthermore it is a very good starting point for the implementation of further ideas to master your metadata.
-### Development Environment
-* Windows 7 64bit / Ubuntu 15.10 64bit
-* JDK 7 & JDK 8
-* Eclipse-IDE
-* Maven Dependency Management
-* Git & Github (of course :-) )
-* Windows Installer Xml Compiler (if you want to generate a Windows-installer next to the portable version)
-* Various open-source libraries managed by Maven
-* Travis-CI for automated builds
+In the first instance this tool has been developed to avoid writing technical documentations and to be able to analyze salesforce.com data using SQL. Since then it evolved to a stable application helping you save time with things which can normally steal a lot of time (e.g. finding all implicit members in a package.xml). sfdcCommander is a client application which can be used manually or via scheduled jobs. If you are looking for an online-service which does this job for you, check out [forcebox](https://force-box.com/). It offers similar features plus many more to optimize your salesforce.com release management process. Furthermore forcebox follows a more-generic approach of salesforce.com metadata-analysis (e.g. instead of XSLT for the documentation). sfdcCommander itself can be helpful and if you are a technical person working with salesforce.com. Furthermore it is a very good starting point for the implementation of further ideas to master your metadata.
 
-### Build Process
-This project uses Travis-CI for it's builds.
-Current build status: [![Build Status](https://travis-ci.org/jwiesel/sfdcCommander.svg?branch=master)](https://travis-ci.org/jwiesel/sfdcCommander)
+### How to install sfdcCommander?
+sfdcCommander is offered in three different versions in the [download-area](https://github.com/jwiesel/sfdcCommander/releases).
+* Windows Installer (.msi)
+* Debian Installer (.deb)
+* Portable (.zip)
+
+The two installers offer a nice installation, deinstallation and upgrade dialog as you are used to from other client applications. Furthermore, you neither need to copy or replace files nor application launcher shortcuts. On the other hand the portable version is operating system independant and can easily be carried (e.g. on a usb-stick).
 
 ### How to configure & start sfdcCommander?
 sfdcCommander offers two different user interfaces. A graphical user interface (GUI) and a command line interface (CLI). The GUI is optimized to work on Windows and Linux based operating systems.
@@ -60,6 +54,22 @@ java -jar sfdcCommander.jar --render -c config/SampleOrg.properties
 ```
 * Or you can easily select the required action in the GUI.
 ![sfdcCommander Graphical User Interface](http://static.force-box.com/img/sfdcCommander-userinterface.png)
+
+Goodie: If you installed sfdcCommander via the installer packages, you don't need to look for the sfdcCommander.jar, but can easily launch it as any other application via the "Start-Menu" on of your operating system.
+
+### Build Process
+This project uses Travis-CI for it's builds.
+Current build status: [![Build Status](https://travis-ci.org/jwiesel/sfdcCommander.svg?branch=master)](https://travis-ci.org/jwiesel/sfdcCommander)
+
+### Development Environment
+* Windows 7 64bit / Ubuntu 15.10 64bit
+* JDK 7 & JDK 8
+* Eclipse-IDE
+* Maven Dependency Management
+* Git & Github (of course :-) )
+* Windows Installer Xml Compiler (if you want to generate a Windows-installer next to the portable version)
+* Various open-source libraries managed by Maven
+* Travis-CI for automated builds
 
 ## What else?
 I am very curious for any kind of feedback! Write me your ideas or just create new issues here in Github. I will be happy to have a look and to implement them, if possible. :-) I hope this tool helps!
