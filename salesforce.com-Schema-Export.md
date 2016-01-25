@@ -1,8 +1,10 @@
+![MetaDataExportIcon](https://camo.githubusercontent.com/2f13747fbada9f64bc8632315b55f2c27594fbbc/687474703a2f2f7374617469632e666f7263652d626f782e636f6d2f696d672f6d657461646174612d646f776e6c6f61642e706e67)
+
 The sfdcCommander can create a dump of the meta data configguration of your Salesforce.com's org.
 
-The database is created by executing the --exportsrc command.
+The database is created by executing the '--exportsrc' command.
 
-Example: java -jar sfdcCommander.jar --exportsrc -c config/configfile.properties
+'Example: java -jar sfdcCommander.jar --exportsrc -c config/configfile.properties'
 
 It will create a folder structure below directory of the sfdcCommander jar file. 
 
