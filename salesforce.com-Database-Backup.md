@@ -1,3 +1,4 @@
+![DataBaseBackupIcon](https://camo.githubusercontent.com/39d23df7e6545a09c0ccd8c870f4bc9701202f78/687474703a2f2f7374617469632e666f7263652d626f782e636f6d2f696d672f64617461626173652d6261636b75702e706e67)
 # salesforce.com Database-Backup
 The sfdcCommander can create a SQLite database copy of the Salesforce.com's org database content (notes, attachments, files etc. are not exported).
 
