@@ -50,7 +50,7 @@ Installation on Windows is tested with Windows 7. There are two methods provided
 ##### Windows Installer
 * Download the msi file from github
 * Locate your download directory.
-* Double click on the mis file.
+* Double click on the msi file.
 * Installation will be processed automatically.
 
 ##### No-Install Compressed Archive
