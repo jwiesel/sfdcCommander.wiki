@@ -23,6 +23,42 @@ General information about sfdcCommander can be found on the [project start page]
 
 ## Good to know
 ### How to install sfdcCommander?
+In general you need to download one of the release packages for sfdcCommander from Github.
+#### Windows
+Installation on Windows is tested with Windows 7. There are two methods provided:
+1. Using a Windows Installer Package (Convenient, but less configurable)
+2. Using a Non-Installer Option, if your access rights are not sufficient or you want to install sdfcCommander e.g. in your user's folderpath.
+##### Windows Installer
+Download the msi file from github
+Locate your download directory.
+Double click on the mis file.
+Installation will be processed automatically.
+
+##### No-Install Compressed Archive
+Download the zip file from github
+Locate your download directory
+Use either the compressed folder option in Windows Explorer (right mouse click - unpack all files) or
+use a compression untility like 7-zip to unpack the Zip file
+You can place the file in any directory on a local drive that you like
+
+#### Linux
+Download the deb file as debian installation package
+locate your download directory
+click on the deb file
+the installation is performed automatically
+
+##### Result
+The sfdcCommender will be put into the following folder structure
+`-root directory`
+`-sfdcCommander.jar`
+`---config directory`
+`---SampleConfig.properties File`
+
+##### SQLite
+If you want to use the Database Export function, you need to have a working SQLite configuration in your JAVA installation.
+This can be done by adding an SQLite.jar into the same directory as sfdcCommander or putting it to the /lib directory of your JAVA runtime or by adding a path with the SQLite.jar to the JAVA_LIB environment variable.
+
 ### How to configure & start sfdcCommander?
+Any configuration is 
 ### Build Process
 ### Development Environment
