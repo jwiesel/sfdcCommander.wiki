@@ -4,8 +4,8 @@ The sfdcCommander can create a dump of the meta data configguration of your Sale
 
 The database is created by executing the `--exportsrc` command.
 
-Example: 
-        java -jar sfdcCommander.jar --exportsrc -c config/configfile.properties
+Example:          
+              java -jar sfdcCommander.jar --exportsrc -c config/configfile.properties
 
 It will create a folder structure below the root directory of the sfdcCommander jar file with the name of the source org specified in the `sf.systemname` parameter in the properties file.
 
