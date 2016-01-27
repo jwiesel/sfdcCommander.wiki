@@ -8,10 +8,10 @@
 ### [salesforce.com Database-Backup](salesforce.com database backup)
 ![salesforce.com Database Backup](http://static.force-box.com/img/database-backup.png)
 
-### salesforce.com Schema-Export
+### [salesforce.com Schema-Export](salesforce.com schema export)
 ![salesforce.com Schema-Export](http://static.force-box.com/img/schema-export.png)
 
-### salesforce.com Metadata-Downloader
+### [salesforce.com Metadata-Downloader](salesforce.com metadata download)
 ![Automatic salesforce.com Metadata Download](http://static.force-box.com/img/metadata-download.png)
 
 ## Drafted Features
