@@ -5,14 +5,32 @@
 ### [salesforce.com Tech-Docu Generator](salesforce.com-tech-docu-generator)
 ![salesforce.com Documentation Generator](http://static.force-box.com/img/documentation-generator.png)
 
+
+Will create a HTML documentation of the metadata configuration of a Salesforce.com ORG. A webbrowser is needed to display and navigate through the documentation rendered.
+
+
+
 ### [salesforce.com Database-Backup](salesforce.com database backup)
 ![salesforce.com Database Backup](http://static.force-box.com/img/database-backup.png)
+
+
+Will create a local database backup of the database data of a Salesforce.com ORG. You need to be able to handle SQLite files to access the data exported to your local drive.
+
+
 
 ### [salesforce.com Schema-Export](salesforce.com schema export)
 ![salesforce.com Schema-Export](http://static.force-box.com/img/schema-export.png)
 
+
+Will create a local backup of the metadata configuration of a Salesforce.com ORG. All configuration data is stored in XML files like the metadata api call result for each single element would look alike. You need either a webbrowser capable to display XML files or a text editor like Notepad++ to access the data.
+
+
 ### [salesforce.com Metadata-Downloader](salesforce.com metadata download)
 ![Automatic salesforce.com Metadata Download](http://static.force-box.com/img/metadata-download.png)
+
+
+Will create a local backup of the metadata configuration of a Salesforce.com ORG formatted as Microsoft Excel files for each entity of the metadata configuration in a readable format. You need an office software like Microsoft Excel, OpenOffice or LibreOffice to access the data.
+
 
 ## Drafted Features
 ### Metadata-Comparison
