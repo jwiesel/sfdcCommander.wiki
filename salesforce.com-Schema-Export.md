@@ -1,7 +1,9 @@
 ![ExcelExportIcon](https://camo.githubusercontent.com/639c82b2145dc78424dc3d4f7c32a4bff1491613/687474703a2f2f7374617469632e666f7263652d626f782e636f6d2f696d672f736368656d612d6578706f72742e706e67)
 
+## About
 The sfdcCommander can create a complete overview of the object configuration of your Salesforce.com Orgs.
 
+## How to user
 The overview is created by executing the `--renderxls` command or by selecting action `Export Schema` in the user interface.
 
 Example: 
