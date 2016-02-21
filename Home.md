@@ -10,7 +10,7 @@ Will create a HTML documentation of the metadata configuration of a Salesforce.c
 
 
 
-### [salesforce.com Database-Backup](salesforce.com database backup)
+### [salesforce.com Database-Backup](salesforce.com-database-backup)
 ![salesforce.com Database Backup](http://static.force-box.com/img/database-backup.png)
 
 
@@ -18,14 +18,14 @@ Will create a local database backup of the database data of a Salesforce.com ORG
 
 
 
-### [salesforce.com Schema-Export](salesforce.com schema export)
+### [salesforce.com Schema-Export](salesforce.com-schema-export)
 ![salesforce.com Schema-Export](http://static.force-box.com/img/schema-export.png)
 
 
 Will create a local backup of the metadata configuration of a Salesforce.com ORG. All configuration data is stored in XML files like the metadata api call result for each single element would look alike. You need either a webbrowser capable to display XML files or a text editor like Notepad++ to access the data.
 
 
-### [salesforce.com Metadata-Downloader](salesforce.com metadata download)
+### [salesforce.com Metadata-Downloader](salesforce.com-metadata-downloader)
 ![Automatic salesforce.com Metadata Download](http://static.force-box.com/img/metadata-download.png)
 
 
