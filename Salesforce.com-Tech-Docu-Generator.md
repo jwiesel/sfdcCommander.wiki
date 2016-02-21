@@ -1,5 +1,4 @@
 ![TechDocuIcon](https://camo.githubusercontent.com/b9fda5e3287488acb99c27ae168fdf04abedb5bd/687474703a2f2f7374617469632e666f7263652d626f782e636f6d2f696d672f646f63756d656e746174696f6e2d67656e657261746f722e706e67)
-# salesforce.com Tech-Docu Generator
 ## About
 The salesforce.com Tech-Docu Generator offers you a complete system-documentation of your salesforce-Org with one click. The documentation is easy to use and contains most of the salesforce.com entities. You can even change the format of the documentation easily, just by updating the documentation-transformers (XSLT-Files). If an entity is missing, just copy one of the existing transformers and update the contents.
 ## Benefits
